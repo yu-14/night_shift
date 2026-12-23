@@ -1,16 +1,18 @@
 # Night Shift morning report
 
-Updated 2026-12-23T17:04:48.828Z
+Updated 2026-12-23T17:10:34.446Z
 
 ## PRs waiting for human approval
 
 - https://github.com/yu-14/express/pull/1
+- https://github.com/yu-14/express/pull/2
 
-## Fixed (1)
+## Fixed (2)
 
 | Issue | Rule | File | PR | Note |
 |---|---|---|---|---|
 | AaKfYJ4n6OQB5vM-cpj9 | javascript:S7773 | lib/utils.js:111 | https://github.com/yu-14/express/pull/1 | Quality gate passed; waiting for human approval |
+| AaKfYJ7J6OQB5vM-cpkK | javascript:S7773 | examples/params/index.js:25 | https://github.com/yu-14/express/pull/2 | Quality gate passed; waiting for human approval |
 
 ## Skipped (0)
 
@@ -35,8 +37,9 @@ None.
 | AaKfYJ606OQB5vM-cpkI | javascript:S7773 | examples/resource/index.js:23 | - | Run ended early: Step ready-or-close failed. Check for an open pull request. |
 | AaKfYJ7J6OQB5vM-cpkJ | javascript:S7773 | examples/params/index.js:24 | - | Run ended early: Step ready-or-close failed. Check for an open pull request. |
 
-## Restarts detected (1)
+## Restarts detected (2)
 
 - 2026-12-23T08:26:34.735Z: run durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe resumed from step 3
+- 2026-12-23T17:05:50.362Z: run durable_run_dd99014a-733d-4a07-b716-cb7a6ecf6bee resumed from step 3
 
 Cycles with no eligible issue: 0
