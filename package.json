@@ -1,0 +1,29 @@
+{
+  "name": "night-shift-tech-debt-crew",
+  "version": "0.1.0",
+  "private": true,
+  "description": "An Omega agent team that fixes one safe SonarQube Cloud issue per cycle.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test \"dist/test/**/*.test.js\"",
+    "start": "node dist/src/cli.js run",
+    "once": "node dist/src/cli.js once",
+    "resume": "node dist/src/cli.js resume",
+    "dry-run": "node dist/src/cli.js dry-run",
+    "check:scope": "node scripts/check-scope.mjs"
+  },
+  "dependencies": {
+    "@future-agi/omega-core": "^1.9.0",
+    "@future-agi/omega-memory": "^1.9.0",
+    "@future-agi/omega-sdk": "^1.9.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}
