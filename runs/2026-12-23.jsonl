@@ -1,0 +1,320 @@
+{"time":"2026-12-23T08:25:48.649Z","event":"cycle.start","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe"}
+{"time":"2026-12-23T08:25:48.711Z","event":"step.start","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","step":"pick","agent":"scout"}
+{"time":"2026-12-23T08:25:53.211Z","event":"issue.picked","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","issue":"AaKfYJ4n6OQB5vM-cpj9","rule":"javascript:S7773","file":"lib/utils.js","line":111}
+{"time":"2026-12-23T08:25:53.211Z","event":"step.end","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","step":"pick","agent":"scout"}
+{"time":"2026-12-23T08:25:53.253Z","event":"agent.handoff","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","from":"scout","to":"fixer"}
+{"time":"2026-12-23T08:25:53.253Z","event":"step.start","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T08:25:54.286Z","event":"step.end","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T08:25:54.305Z","event":"step.start","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T08:26:19.162Z","event":"recovery.waiting","ms":15000}
+{"time":"2026-12-23T08:26:34.733Z","event":"resumed from step 3","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","next":"fix"}
+{"time":"2026-12-23T08:26:34.785Z","event":"step.start","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T08:28:34.479Z","event":"step.end","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T08:28:34.511Z","event":"agent.handoff","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","from":"fixer","to":"gatekeeper"}
+{"time":"2026-12-23T08:28:34.512Z","event":"step.start","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","step":"push-and-draft-pr","agent":"gatekeeper"}
+{"time":"2026-12-23T08:28:42.800Z","event":"pr.draft","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","pr":"https://github.com/yu-14/express/pull/1"}
+{"time":"2026-12-23T08:28:42.801Z","event":"step.end","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","step":"push-and-draft-pr","agent":"gatekeeper"}
+{"time":"2026-12-23T08:28:42.820Z","event":"step.start","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","step":"wait-gate","agent":"gatekeeper"}
+{"time":"2026-12-23T08:29:43.957Z","event":"gate.result","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","gate":"OK"}
+{"time":"2026-12-23T08:29:43.958Z","event":"step.end","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","step":"wait-gate","agent":"gatekeeper"}
+{"time":"2026-12-23T08:29:43.978Z","event":"step.start","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T08:29:46.899Z","event":"issue.done","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","issue":"AaKfYJ4n6OQB5vM-cpj9","status":"fixed","reason":"Quality gate passed; waiting for human approval","pr":"https://github.com/yu-14/express/pull/1"}
+{"time":"2026-12-23T08:29:46.899Z","event":"step.end","runId":"durable_run_f9e80d7b-b596-49ff-84df-ff9b8fa56fbe","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T08:50:41.078Z","event":"window.start","startedAt":"2026-12-23T08:50:41.076Z","resumed":false}
+{"time":"2026-12-23T08:50:41.135Z","event":"cycle.start","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee"}
+{"time":"2026-12-23T08:50:41.220Z","event":"step.start","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","step":"pick","agent":"scout"}
+{"time":"2026-12-23T08:50:47.199Z","event":"issue.picked","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","issue":"AaKfYJ226OQB5vM-cpjn","rule":"javascript:S7773","file":"test/res.status.js","line":196}
+{"time":"2026-12-23T08:50:47.200Z","event":"step.end","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","step":"pick","agent":"scout"}
+{"time":"2026-12-23T08:50:47.221Z","event":"agent.handoff","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","from":"scout","to":"fixer"}
+{"time":"2026-12-23T08:50:47.222Z","event":"step.start","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T08:50:48.126Z","event":"step.end","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T08:50:48.146Z","event":"step.start","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T09:05:48.731Z","event":"step.error","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","step":"fix","agent":"fixer","error":"tirion timed out after 15 minutes"}
+{"time":"2026-12-23T09:05:48.798Z","event":"step.skipped","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","step":"push-and-draft-pr","agent":"gatekeeper"}
+{"time":"2026-12-23T09:05:48.845Z","event":"step.skipped","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","step":"wait-gate","agent":"gatekeeper"}
+{"time":"2026-12-23T09:05:48.894Z","event":"step.start","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T09:05:50.203Z","event":"step.error","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T09:06:00.246Z","event":"step.start","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T09:06:01.256Z","event":"step.error","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T09:06:11.280Z","event":"step.start","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T09:06:12.256Z","event":"step.error","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T09:06:12.379Z","event":"issue.done","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","issue":"AaKfYJ226OQB5vM-cpjn","status":"failed","reason":"Run ended early: Step ready-or-close failed. Check for an open pull request."}
+{"time":"2026-12-23T09:06:12.380Z","event":"cycle.end","runId":"durable_run_e3a9ea56-9bc6-43d8-87e2-62cf5c4676ee","status":"failed"}
+{"time":"2026-12-23T09:06:12.380Z","event":"agent.handoff","from":"gatekeeper","to":"reporter"}
+{"time":"2026-12-23T09:20:41.458Z","event":"cycle.start","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043"}
+{"time":"2026-12-23T09:20:41.610Z","event":"step.start","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","step":"pick","agent":"scout"}
+{"time":"2026-12-23T09:20:45.976Z","event":"issue.picked","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","issue":"AaKfYJ3i6OQB5vM-cpjo","rule":"javascript:S7773","file":"test/res.cookie.js","line":74}
+{"time":"2026-12-23T09:20:45.976Z","event":"step.end","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","step":"pick","agent":"scout"}
+{"time":"2026-12-23T09:20:46.010Z","event":"agent.handoff","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","from":"scout","to":"fixer"}
+{"time":"2026-12-23T09:20:46.010Z","event":"step.start","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T09:20:47.202Z","event":"step.end","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T09:20:47.245Z","event":"step.start","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T09:24:39.349Z","event":"step.end","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T09:24:39.380Z","event":"agent.handoff","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","from":"fixer","to":"gatekeeper"}
+{"time":"2026-12-23T09:24:39.380Z","event":"step.start","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","step":"push-and-draft-pr","agent":"gatekeeper"}
+{"time":"2026-12-23T09:24:41.591Z","event":"step.error","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","step":"push-and-draft-pr","agent":"gatekeeper","error":"git push origin exited 128: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/yu-14/express/'"}
+{"time":"2026-12-23T09:24:41.617Z","event":"step.skipped","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","step":"wait-gate","agent":"gatekeeper"}
+{"time":"2026-12-23T09:24:41.641Z","event":"step.start","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T09:24:42.686Z","event":"step.error","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T09:24:52.706Z","event":"step.start","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T09:24:53.790Z","event":"step.error","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T09:25:03.810Z","event":"step.start","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T09:25:05.429Z","event":"step.error","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T09:25:05.528Z","event":"issue.done","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","issue":"AaKfYJ3i6OQB5vM-cpjo","status":"failed","reason":"Run ended early: Step ready-or-close failed. Check for an open pull request."}
+{"time":"2026-12-23T09:25:05.529Z","event":"cycle.end","runId":"durable_run_b2a73873-62ed-4e8c-973c-d13aee669043","status":"failed"}
+{"time":"2026-12-23T09:25:05.530Z","event":"agent.handoff","from":"gatekeeper","to":"reporter"}
+{"time":"2026-12-23T09:50:41.856Z","event":"cycle.start","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f"}
+{"time":"2026-12-23T09:50:42.426Z","event":"step.start","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","step":"pick","agent":"scout"}
+{"time":"2026-12-23T09:50:49.157Z","event":"issue.picked","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","issue":"AaKfYJ5I6OQB5vM-cpj-","rule":"javascript:S7773","file":"lib/response.js","line":768}
+{"time":"2026-12-23T09:50:49.158Z","event":"step.end","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","step":"pick","agent":"scout"}
+{"time":"2026-12-23T09:50:49.227Z","event":"agent.handoff","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","from":"scout","to":"fixer"}
+{"time":"2026-12-23T09:50:49.228Z","event":"step.start","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T09:50:50.891Z","event":"step.end","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T09:50:50.952Z","event":"step.start","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T09:56:13.360Z","event":"step.end","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T09:56:13.426Z","event":"agent.handoff","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","from":"fixer","to":"gatekeeper"}
+{"time":"2026-12-23T09:56:13.426Z","event":"step.start","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","step":"push-and-draft-pr","agent":"gatekeeper"}
+{"time":"2026-12-23T09:56:16.639Z","event":"step.error","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","step":"push-and-draft-pr","agent":"gatekeeper","error":"git push origin exited 128: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/yu-14/express/'"}
+{"time":"2026-12-23T09:56:16.688Z","event":"step.skipped","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","step":"wait-gate","agent":"gatekeeper"}
+{"time":"2026-12-23T09:56:16.732Z","event":"step.start","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T09:56:18.148Z","event":"step.error","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T09:56:28.173Z","event":"step.start","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T09:56:29.593Z","event":"step.error","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T09:56:39.624Z","event":"step.start","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T09:56:40.969Z","event":"step.error","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T09:56:41.356Z","event":"issue.done","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","issue":"AaKfYJ5I6OQB5vM-cpj-","status":"failed","reason":"Run ended early: Step ready-or-close failed. Check for an open pull request."}
+{"time":"2026-12-23T09:56:41.357Z","event":"cycle.end","runId":"durable_run_a75aa6db-fc09-4131-a85a-50baf1dce86f","status":"failed"}
+{"time":"2026-12-23T09:56:41.358Z","event":"agent.handoff","from":"gatekeeper","to":"reporter"}
+{"time":"2026-12-23T10:20:42.831Z","event":"cycle.start","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9"}
+{"time":"2026-12-23T10:20:43.228Z","event":"step.start","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","step":"pick","agent":"scout"}
+{"time":"2026-12-23T10:20:45.418Z","event":"issue.picked","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","issue":"AaKfYJ1E6OQB5vM-cpjJ","rule":"javascript:S1313","file":"test/req.ip.js","line":51}
+{"time":"2026-12-23T10:20:45.419Z","event":"step.end","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","step":"pick","agent":"scout"}
+{"time":"2026-12-23T10:20:45.507Z","event":"agent.handoff","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","from":"scout","to":"fixer"}
+{"time":"2026-12-23T10:20:45.508Z","event":"step.start","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T10:20:47.456Z","event":"step.end","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T10:20:47.494Z","event":"step.start","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T10:35:46.908Z","event":"step.error","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","step":"fix","agent":"fixer","error":"tirion timed out after 15 minutes"}
+{"time":"2026-12-23T10:35:46.964Z","event":"step.skipped","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","step":"push-and-draft-pr","agent":"gatekeeper"}
+{"time":"2026-12-23T10:35:47.030Z","event":"step.skipped","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","step":"wait-gate","agent":"gatekeeper"}
+{"time":"2026-12-23T10:35:47.077Z","event":"step.start","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T10:35:50.668Z","event":"step.error","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T10:36:00.696Z","event":"step.start","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T10:36:11.921Z","event":"step.error","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: error connecting to api.github.com\ncheck your internet connection or https://githubstatus.com"}
+{"time":"2026-12-23T10:36:21.963Z","event":"step.start","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T10:36:23.397Z","event":"step.error","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T10:36:23.561Z","event":"issue.done","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","issue":"AaKfYJ1E6OQB5vM-cpjJ","status":"failed","reason":"Run ended early: Step ready-or-close failed. Check for an open pull request."}
+{"time":"2026-12-23T10:36:23.562Z","event":"cycle.end","runId":"durable_run_cca1dae9-44c9-455d-83be-d1c38bd2f5b9","status":"failed"}
+{"time":"2026-12-23T10:36:23.562Z","event":"agent.handoff","from":"gatekeeper","to":"reporter"}
+{"time":"2026-12-23T10:50:42.601Z","event":"cycle.start","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8"}
+{"time":"2026-12-23T10:50:42.959Z","event":"step.start","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","step":"pick","agent":"scout"}
+{"time":"2026-12-23T10:50:45.405Z","event":"issue.picked","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","issue":"AaKfYJ1E6OQB5vM-cpjK","rule":"javascript:S1313","file":"test/req.ip.js","line":52}
+{"time":"2026-12-23T10:50:45.406Z","event":"step.end","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","step":"pick","agent":"scout"}
+{"time":"2026-12-23T10:50:45.473Z","event":"agent.handoff","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","from":"scout","to":"fixer"}
+{"time":"2026-12-23T10:50:45.473Z","event":"step.start","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T10:50:47.086Z","event":"step.end","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T10:50:47.151Z","event":"step.start","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T11:05:41.647Z","event":"step.error","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","step":"fix","agent":"fixer","error":"tirion timed out after 15 minutes"}
+{"time":"2026-12-23T11:05:41.724Z","event":"step.skipped","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","step":"push-and-draft-pr","agent":"gatekeeper"}
+{"time":"2026-12-23T11:05:41.811Z","event":"step.skipped","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","step":"wait-gate","agent":"gatekeeper"}
+{"time":"2026-12-23T11:05:41.970Z","event":"step.start","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T11:05:44.053Z","event":"step.error","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T11:05:54.128Z","event":"step.start","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T11:05:55.822Z","event":"step.error","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T11:06:05.843Z","event":"step.start","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T11:06:07.459Z","event":"step.error","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T11:06:07.611Z","event":"issue.done","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","issue":"AaKfYJ1E6OQB5vM-cpjK","status":"failed","reason":"Run ended early: Step ready-or-close failed. Check for an open pull request."}
+{"time":"2026-12-23T11:06:07.612Z","event":"cycle.end","runId":"durable_run_b5c54a5f-9067-4cbe-8b76-67e9c594dcb8","status":"failed"}
+{"time":"2026-12-23T11:06:07.612Z","event":"agent.handoff","from":"gatekeeper","to":"reporter"}
+{"time":"2026-12-23T11:20:36.198Z","event":"cycle.start","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33"}
+{"time":"2026-12-23T11:20:36.504Z","event":"step.start","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","step":"pick","agent":"scout"}
+{"time":"2026-12-23T11:20:38.525Z","event":"issue.picked","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","issue":"AaKfYJ1D6OQB5vM-cpjH","rule":"javascript:S6671","file":"test/app.route.js","line":93}
+{"time":"2026-12-23T11:20:38.526Z","event":"step.end","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","step":"pick","agent":"scout"}
+{"time":"2026-12-23T11:20:38.594Z","event":"agent.handoff","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","from":"scout","to":"fixer"}
+{"time":"2026-12-23T11:20:38.595Z","event":"step.start","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T11:20:39.824Z","event":"step.end","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T11:20:39.892Z","event":"step.start","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T11:23:51.363Z","event":"step.end","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T11:23:51.448Z","event":"agent.handoff","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","from":"fixer","to":"gatekeeper"}
+{"time":"2026-12-23T11:23:51.448Z","event":"step.start","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","step":"push-and-draft-pr","agent":"gatekeeper"}
+{"time":"2026-12-23T11:23:54.574Z","event":"step.error","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","step":"push-and-draft-pr","agent":"gatekeeper","error":"git push origin exited 128: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/yu-14/express/'"}
+{"time":"2026-12-23T11:23:54.637Z","event":"step.skipped","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","step":"wait-gate","agent":"gatekeeper"}
+{"time":"2026-12-23T11:23:54.697Z","event":"step.start","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T11:23:56.148Z","event":"step.error","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T11:24:06.195Z","event":"step.start","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T11:24:07.528Z","event":"step.error","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T11:24:17.062Z","event":"step.start","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T11:24:18.567Z","event":"step.error","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T11:24:18.832Z","event":"issue.done","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","issue":"AaKfYJ1D6OQB5vM-cpjH","status":"failed","reason":"Run ended early: Step ready-or-close failed. Check for an open pull request."}
+{"time":"2026-12-23T11:24:18.833Z","event":"cycle.end","runId":"durable_run_e648c826-3573-4f04-a8ec-b46887be4b33","status":"failed"}
+{"time":"2026-12-23T11:24:18.834Z","event":"agent.handoff","from":"gatekeeper","to":"reporter"}
+{"time":"2026-12-23T11:50:11.630Z","event":"cycle.start","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c"}
+{"time":"2026-12-23T11:50:12.657Z","event":"step.start","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","step":"pick","agent":"scout"}
+{"time":"2026-12-23T11:50:15.059Z","event":"issue.picked","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","issue":"AaKfYJ1D6OQB5vM-cpjI","rule":"javascript:S6671","file":"test/app.route.js","line":160}
+{"time":"2026-12-23T11:50:15.060Z","event":"step.end","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","step":"pick","agent":"scout"}
+{"time":"2026-12-23T11:50:15.264Z","event":"agent.handoff","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","from":"scout","to":"fixer"}
+{"time":"2026-12-23T11:50:15.265Z","event":"step.start","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T11:50:17.064Z","event":"step.end","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T11:50:17.210Z","event":"step.start","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T11:54:17.738Z","event":"step.end","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T11:54:17.838Z","event":"agent.handoff","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","from":"fixer","to":"gatekeeper"}
+{"time":"2026-12-23T11:54:17.839Z","event":"step.start","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","step":"push-and-draft-pr","agent":"gatekeeper"}
+{"time":"2026-12-23T11:54:20.031Z","event":"step.error","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","step":"push-and-draft-pr","agent":"gatekeeper","error":"git push origin exited 128: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/yu-14/express/'"}
+{"time":"2026-12-23T11:54:20.072Z","event":"step.skipped","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","step":"wait-gate","agent":"gatekeeper"}
+{"time":"2026-12-23T11:54:20.167Z","event":"step.start","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T11:54:21.014Z","event":"step.error","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T11:54:31.034Z","event":"step.start","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T11:54:31.952Z","event":"step.error","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T11:54:41.317Z","event":"step.start","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T11:54:42.151Z","event":"step.error","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T11:54:42.291Z","event":"issue.done","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","issue":"AaKfYJ1D6OQB5vM-cpjI","status":"failed","reason":"Run ended early: Step ready-or-close failed. Check for an open pull request."}
+{"time":"2026-12-23T11:54:42.291Z","event":"cycle.end","runId":"durable_run_c6afd924-2b90-41a1-a316-4622a96fe47c","status":"failed"}
+{"time":"2026-12-23T11:54:42.291Z","event":"agent.handoff","from":"gatekeeper","to":"reporter"}
+{"time":"2026-12-23T12:19:40.852Z","event":"cycle.start","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad"}
+{"time":"2026-12-23T12:19:41.590Z","event":"step.start","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","step":"pick","agent":"scout"}
+{"time":"2026-12-23T12:19:44.101Z","event":"issue.picked","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","issue":"AaKfYJ2y6OQB5vM-cpjk","rule":"javascript:S6671","file":"test/app.router.js","line":990}
+{"time":"2026-12-23T12:19:44.101Z","event":"step.end","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","step":"pick","agent":"scout"}
+{"time":"2026-12-23T12:19:44.190Z","event":"agent.handoff","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","from":"scout","to":"fixer"}
+{"time":"2026-12-23T12:19:44.191Z","event":"step.start","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T12:19:45.753Z","event":"step.end","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T12:19:45.896Z","event":"step.start","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T12:22:49.660Z","event":"step.end","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T12:22:49.782Z","event":"agent.handoff","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","from":"fixer","to":"gatekeeper"}
+{"time":"2026-12-23T12:22:49.783Z","event":"step.start","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","step":"push-and-draft-pr","agent":"gatekeeper"}
+{"time":"2026-12-23T12:22:52.676Z","event":"step.error","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","step":"push-and-draft-pr","agent":"gatekeeper","error":"git push origin exited 128: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/yu-14/express/'"}
+{"time":"2026-12-23T12:22:52.741Z","event":"step.skipped","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","step":"wait-gate","agent":"gatekeeper"}
+{"time":"2026-12-23T12:22:52.783Z","event":"step.start","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T12:22:54.076Z","event":"step.error","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T12:23:03.404Z","event":"step.start","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T12:23:04.702Z","event":"step.error","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T12:23:14.728Z","event":"step.start","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T12:23:16.089Z","event":"step.error","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T12:23:16.351Z","event":"issue.done","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","issue":"AaKfYJ2y6OQB5vM-cpjk","status":"failed","reason":"Run ended early: Step ready-or-close failed. Check for an open pull request."}
+{"time":"2026-12-23T12:23:16.352Z","event":"cycle.end","runId":"durable_run_8c5958ba-b5fc-4519-93ed-0346abac94ad","status":"failed"}
+{"time":"2026-12-23T12:23:16.353Z","event":"agent.handoff","from":"gatekeeper","to":"reporter"}
+{"time":"2026-12-23T12:49:09.905Z","event":"cycle.start","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515"}
+{"time":"2026-12-23T12:49:10.882Z","event":"step.start","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","step":"pick","agent":"scout"}
+{"time":"2026-12-23T12:49:17.471Z","event":"issue.picked","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","issue":"AaKfYJ2y6OQB5vM-cpjl","rule":"javascript:S6671","file":"test/app.router.js","line":1053}
+{"time":"2026-12-23T12:49:17.473Z","event":"step.end","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","step":"pick","agent":"scout"}
+{"time":"2026-12-23T12:49:17.635Z","event":"agent.handoff","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","from":"scout","to":"fixer"}
+{"time":"2026-12-23T12:49:17.635Z","event":"step.start","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T12:49:19.334Z","event":"step.end","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T12:49:19.393Z","event":"step.start","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T13:04:00.884Z","event":"step.error","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","step":"fix","agent":"fixer","error":"tirion timed out after 15 minutes"}
+{"time":"2026-12-23T13:04:00.989Z","event":"step.skipped","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","step":"push-and-draft-pr","agent":"gatekeeper"}
+{"time":"2026-12-23T13:04:01.064Z","event":"step.skipped","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","step":"wait-gate","agent":"gatekeeper"}
+{"time":"2026-12-23T13:04:01.135Z","event":"step.start","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T13:04:03.496Z","event":"step.error","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T13:04:13.532Z","event":"step.start","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T13:04:15.088Z","event":"step.error","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T13:04:25.103Z","event":"step.start","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T13:04:26.717Z","event":"step.error","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T13:04:26.993Z","event":"issue.done","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","issue":"AaKfYJ2y6OQB5vM-cpjl","status":"failed","reason":"Run ended early: Step ready-or-close failed. Check for an open pull request."}
+{"time":"2026-12-23T13:04:26.994Z","event":"cycle.end","runId":"durable_run_e138aa94-d223-47cc-b946-10d4924d0515","status":"failed"}
+{"time":"2026-12-23T13:04:26.994Z","event":"agent.handoff","from":"gatekeeper","to":"reporter"}
+{"time":"2026-12-23T13:19:01.173Z","event":"cycle.start","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7"}
+{"time":"2026-12-23T13:19:01.724Z","event":"step.start","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","step":"pick","agent":"scout"}
+{"time":"2026-12-23T13:19:07.318Z","event":"issue.picked","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","issue":"AaKfYJ6z6OQB5vM-cpkF","rule":"javascript:S8786","file":"examples/markdown/index.js","line":20}
+{"time":"2026-12-23T13:19:07.319Z","event":"step.end","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","step":"pick","agent":"scout"}
+{"time":"2026-12-23T13:19:07.390Z","event":"agent.handoff","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","from":"scout","to":"fixer"}
+{"time":"2026-12-23T13:19:07.390Z","event":"step.start","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T13:19:09.886Z","event":"step.end","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T13:19:10.116Z","event":"step.start","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T13:23:36.846Z","event":"step.end","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T13:23:37.007Z","event":"agent.handoff","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","from":"fixer","to":"gatekeeper"}
+{"time":"2026-12-23T13:23:37.007Z","event":"step.start","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","step":"push-and-draft-pr","agent":"gatekeeper"}
+{"time":"2026-12-23T13:23:39.917Z","event":"step.error","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","step":"push-and-draft-pr","agent":"gatekeeper","error":"git push origin exited 128: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/yu-14/express/'"}
+{"time":"2026-12-23T13:23:39.973Z","event":"step.skipped","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","step":"wait-gate","agent":"gatekeeper"}
+{"time":"2026-12-23T13:23:40.046Z","event":"step.start","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T13:23:41.535Z","event":"step.error","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T13:23:51.580Z","event":"step.start","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T13:23:52.534Z","event":"step.error","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T13:24:02.551Z","event":"step.start","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T13:24:03.931Z","event":"step.error","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T13:24:04.167Z","event":"issue.done","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","issue":"AaKfYJ6z6OQB5vM-cpkF","status":"failed","reason":"Run ended early: Step ready-or-close failed. Check for an open pull request."}
+{"time":"2026-12-23T13:24:04.169Z","event":"cycle.end","runId":"durable_run_d82e27e0-7cca-4915-8ec4-9552efe365c7","status":"failed"}
+{"time":"2026-12-23T13:24:04.171Z","event":"agent.handoff","from":"gatekeeper","to":"reporter"}
+{"time":"2026-12-23T13:48:33.038Z","event":"cycle.start","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639"}
+{"time":"2026-12-23T13:48:34.073Z","event":"step.start","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","step":"pick","agent":"scout"}
+{"time":"2026-12-23T13:48:39.222Z","event":"issue.picked","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","issue":"AaKfYJ1E6OQB5vM-cpjL","rule":"javascript:S1313","file":"test/req.ip.js","line":111}
+{"time":"2026-12-23T13:48:39.223Z","event":"step.end","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","step":"pick","agent":"scout"}
+{"time":"2026-12-23T13:48:39.406Z","event":"agent.handoff","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","from":"scout","to":"fixer"}
+{"time":"2026-12-23T13:48:39.406Z","event":"step.start","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T13:48:40.833Z","event":"step.end","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T13:48:40.984Z","event":"step.start","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T13:52:52.340Z","event":"step.end","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T13:52:52.464Z","event":"agent.handoff","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","from":"fixer","to":"gatekeeper"}
+{"time":"2026-12-23T13:52:52.476Z","event":"step.start","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","step":"push-and-draft-pr","agent":"gatekeeper"}
+{"time":"2026-12-23T13:52:55.272Z","event":"step.error","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","step":"push-and-draft-pr","agent":"gatekeeper","error":"git push origin exited 128: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/yu-14/express/'"}
+{"time":"2026-12-23T13:52:55.333Z","event":"step.skipped","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","step":"wait-gate","agent":"gatekeeper"}
+{"time":"2026-12-23T13:52:55.388Z","event":"step.start","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T13:52:56.782Z","event":"step.error","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T13:53:06.805Z","event":"step.start","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T13:53:07.346Z","event":"step.error","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T13:53:17.365Z","event":"step.start","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T13:53:18.667Z","event":"step.error","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T13:53:18.884Z","event":"issue.done","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","issue":"AaKfYJ1E6OQB5vM-cpjL","status":"failed","reason":"Run ended early: Step ready-or-close failed. Check for an open pull request."}
+{"time":"2026-12-23T13:53:18.885Z","event":"cycle.end","runId":"durable_run_c971ea7f-74d9-4964-a5b4-99a488f96639","status":"failed"}
+{"time":"2026-12-23T13:53:18.886Z","event":"agent.handoff","from":"gatekeeper","to":"reporter"}
+{"time":"2026-12-23T14:17:56.791Z","event":"cycle.start","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef"}
+{"time":"2026-12-23T14:17:57.582Z","event":"step.start","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","step":"pick","agent":"scout"}
+{"time":"2026-12-23T14:17:59.872Z","event":"issue.picked","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","issue":"AaKfYJ3s6OQB5vM-cpju","rule":"javascript:S1313","file":"test/req.hostname.js","line":93}
+{"time":"2026-12-23T14:17:59.872Z","event":"step.end","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","step":"pick","agent":"scout"}
+{"time":"2026-12-23T14:17:59.974Z","event":"agent.handoff","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","from":"scout","to":"fixer"}
+{"time":"2026-12-23T14:17:59.974Z","event":"step.start","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T14:18:01.168Z","event":"step.end","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T14:18:01.202Z","event":"step.start","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T14:32:35.283Z","event":"step.error","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","step":"fix","agent":"fixer","error":"tirion timed out after 15 minutes"}
+{"time":"2026-12-23T14:32:35.333Z","event":"step.skipped","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","step":"push-and-draft-pr","agent":"gatekeeper"}
+{"time":"2026-12-23T14:32:35.396Z","event":"step.skipped","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","step":"wait-gate","agent":"gatekeeper"}
+{"time":"2026-12-23T14:32:35.434Z","event":"step.start","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T14:32:36.748Z","event":"step.error","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T14:32:46.789Z","event":"step.start","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T14:32:47.686Z","event":"step.error","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T14:32:56.708Z","event":"step.start","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T14:32:57.585Z","event":"step.error","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T14:32:57.758Z","event":"issue.done","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","issue":"AaKfYJ3s6OQB5vM-cpju","status":"failed","reason":"Run ended early: Step ready-or-close failed. Check for an open pull request."}
+{"time":"2026-12-23T14:32:57.760Z","event":"cycle.end","runId":"durable_run_1e71e80c-5a7c-419d-ad97-6eca850c93ef","status":"failed"}
+{"time":"2026-12-23T14:32:57.760Z","event":"agent.handoff","from":"gatekeeper","to":"reporter"}
+{"time":"2026-12-23T14:47:30.317Z","event":"cycle.start","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a"}
+{"time":"2026-12-23T14:47:30.665Z","event":"step.start","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","step":"pick","agent":"scout"}
+{"time":"2026-12-23T14:47:33.613Z","event":"issue.picked","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","issue":"AaKfYJ606OQB5vM-cpkI","rule":"javascript:S7773","file":"examples/resource/index.js","line":23}
+{"time":"2026-12-23T14:47:33.614Z","event":"step.end","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","step":"pick","agent":"scout"}
+{"time":"2026-12-23T14:47:33.822Z","event":"agent.handoff","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","from":"scout","to":"fixer"}
+{"time":"2026-12-23T14:47:33.823Z","event":"step.start","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T14:47:35.067Z","event":"step.end","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T14:47:35.114Z","event":"step.start","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T14:49:10.691Z","event":"step.end","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T14:49:10.750Z","event":"agent.handoff","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","from":"fixer","to":"gatekeeper"}
+{"time":"2026-12-23T14:49:10.750Z","event":"step.start","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","step":"push-and-draft-pr","agent":"gatekeeper"}
+{"time":"2026-12-23T14:49:12.710Z","event":"step.error","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","step":"push-and-draft-pr","agent":"gatekeeper","error":"git push origin exited 128: remote: Invalid username or token. Password authentication is not supported for Git operations.\nfatal: Authentication failed for 'https://github.com/yu-14/express/'"}
+{"time":"2026-12-23T14:49:12.759Z","event":"step.skipped","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","step":"wait-gate","agent":"gatekeeper"}
+{"time":"2026-12-23T14:49:12.838Z","event":"step.start","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T14:49:13.746Z","event":"step.error","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T14:49:23.773Z","event":"step.start","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T14:49:25.138Z","event":"step.error","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T14:49:34.052Z","event":"step.start","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T14:49:34.879Z","event":"step.error","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T14:49:35.135Z","event":"issue.done","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","issue":"AaKfYJ606OQB5vM-cpkI","status":"failed","reason":"Run ended early: Step ready-or-close failed. Check for an open pull request."}
+{"time":"2026-12-23T14:49:35.136Z","event":"cycle.end","runId":"durable_run_0493d66b-2a4c-4528-bc7e-067e31bed40a","status":"failed"}
+{"time":"2026-12-23T14:49:35.136Z","event":"agent.handoff","from":"gatekeeper","to":"reporter"}
+{"time":"2026-12-23T15:16:46.596Z","event":"cycle.start","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a"}
+{"time":"2026-12-23T15:16:46.933Z","event":"step.start","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","step":"pick","agent":"scout"}
+{"time":"2026-12-23T15:16:57.944Z","event":"issue.picked","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","issue":"AaKfYJ7J6OQB5vM-cpkJ","rule":"javascript:S7773","file":"examples/params/index.js","line":24}
+{"time":"2026-12-23T15:16:57.944Z","event":"step.end","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","step":"pick","agent":"scout"}
+{"time":"2026-12-23T15:16:57.989Z","event":"agent.handoff","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","from":"scout","to":"fixer"}
+{"time":"2026-12-23T15:16:57.990Z","event":"step.start","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T15:16:59.421Z","event":"step.end","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T15:16:59.499Z","event":"step.start","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T15:20:40.945Z","event":"step.error","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","step":"fix","agent":"fixer","error":"tirion exited 1: sable result after retrying. Completion recovery stopped: the check still fails after one request, with no file changed since. The check `npx --no-install mocha --require test/support/env test/acceptance/params.js` still fails · continue it in the session with `tirion --resume sess_47ca6e6ad03d7a14`"}
+{"time":"2026-12-23T15:20:41.084Z","event":"step.skipped","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","step":"push-and-draft-pr","agent":"gatekeeper"}
+{"time":"2026-12-23T15:20:41.118Z","event":"step.skipped","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","step":"wait-gate","agent":"gatekeeper"}
+{"time":"2026-12-23T15:20:41.224Z","event":"step.start","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T15:20:42.468Z","event":"step.error","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T15:20:52.501Z","event":"step.start","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T15:20:53.355Z","event":"step.error","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T15:21:03.371Z","event":"step.start","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","step":"ready-or-close","agent":"gatekeeper"}
+{"time":"2026-12-23T15:21:04.209Z","event":"step.error","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","step":"ready-or-close","agent":"gatekeeper","error":"gh pr list exited 1: HTTP 401: Bad credentials (https://api.github.com/graphql)\nTry authenticating with:  gh auth login -h github.com"}
+{"time":"2026-12-23T15:21:04.469Z","event":"issue.done","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","issue":"AaKfYJ7J6OQB5vM-cpkJ","status":"failed","reason":"Run ended early: Step ready-or-close failed. Check for an open pull request."}
+{"time":"2026-12-23T15:21:04.470Z","event":"cycle.end","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","status":"failed"}
+{"time":"2026-12-23T15:21:04.470Z","event":"agent.handoff","from":"gatekeeper","to":"reporter"}
+{"time":"2026-12-23T15:21:05.399Z","event":"window.end"}
