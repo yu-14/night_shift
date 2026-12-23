@@ -318,3 +318,14 @@
 {"time":"2026-12-23T15:21:04.470Z","event":"cycle.end","runId":"durable_run_001ea938-eb71-4991-8606-5b84bcfc709a","status":"failed"}
 {"time":"2026-12-23T15:21:04.470Z","event":"agent.handoff","from":"gatekeeper","to":"reporter"}
 {"time":"2026-12-23T15:21:05.399Z","event":"window.end"}
+{"time":"2026-12-23T17:04:49.600Z","event":"cycle.start","runId":"durable_run_dd99014a-733d-4a07-b716-cb7a6ecf6bee"}
+{"time":"2026-12-23T17:04:50.023Z","event":"step.start","runId":"durable_run_dd99014a-733d-4a07-b716-cb7a6ecf6bee","step":"pick","agent":"scout"}
+{"time":"2026-12-23T17:04:52.056Z","event":"issue.picked","runId":"durable_run_dd99014a-733d-4a07-b716-cb7a6ecf6bee","issue":"AaKfYJ7J6OQB5vM-cpkK","rule":"javascript:S7773","file":"examples/params/index.js","line":25}
+{"time":"2026-12-23T17:04:52.057Z","event":"step.end","runId":"durable_run_dd99014a-733d-4a07-b716-cb7a6ecf6bee","step":"pick","agent":"scout"}
+{"time":"2026-12-23T17:04:52.163Z","event":"agent.handoff","runId":"durable_run_dd99014a-733d-4a07-b716-cb7a6ecf6bee","from":"scout","to":"fixer"}
+{"time":"2026-12-23T17:04:52.164Z","event":"step.start","runId":"durable_run_dd99014a-733d-4a07-b716-cb7a6ecf6bee","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T17:04:53.170Z","event":"step.end","runId":"durable_run_dd99014a-733d-4a07-b716-cb7a6ecf6bee","step":"branch","agent":"fixer"}
+{"time":"2026-12-23T17:04:53.212Z","event":"step.start","runId":"durable_run_dd99014a-733d-4a07-b716-cb7a6ecf6bee","step":"fix","agent":"fixer"}
+{"time":"2026-12-23T17:05:34.506Z","event":"recovery.waiting","ms":15000}
+{"time":"2026-12-23T17:05:50.362Z","event":"resumed from step 3","runId":"durable_run_dd99014a-733d-4a07-b716-cb7a6ecf6bee","next":"fix"}
+{"time":"2026-12-23T17:05:50.393Z","event":"step.start","runId":"durable_run_dd99014a-733d-4a07-b716-cb7a6ecf6bee","step":"fix","agent":"fixer"}
